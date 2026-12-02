@@ -6,7 +6,7 @@
 # 필요: gh(로그인) 또는 curl, zstd
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-REPO="AwesomeZun/FlyVigilance"
+REPO="dr-jun/Project-FlyGate"
 TAG="data-v1"
 TMP="$ROOT/data/.download"
 mkdir -p "$TMP"
